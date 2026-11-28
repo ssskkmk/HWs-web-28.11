@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Специалист по дизайну цифровых музеев — вакансия ВКонтакте.">
+    <title>Специалист по дизайну цифровых музеев — Mattee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <span class="logo" aria-label="Главная">
+          <img src="images/adc-logo.svg" width="99" height="34" alt="ADC">
+        </span>
+        <nav class="desktop-nav" aria-label="Основная навигация">
+          <button>Вакансии</button>
+          <button>Работодателям</button>
+        </nav>
+        <button class="button primary publish">Опубликовать</button>
+        <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Мобильная навигация">
+          <button>Вакансии</button>
+          <button>Работодателям</button>
+          <button>Опубликовать</button>
+        </nav>
+      </header>
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <button>Вакансии</button>
+        <span>
+          /
+        </span>
+        <span>
+          Вконтакте
+        </span>
+        <span>
+          /
+        </span>
+        <span class="current">
+          <span class="desktop-crumb">
+            Специалист по дизайну цифровых музеев
+          </span>
+          <span class="mobile-crumb">
+            Художник концепт-арта
+          </span>
+        </span>
+      </nav>
+      <main>
+        <section class="card vacancy" aria-labelledby="vacancy-title">
+          <div>
+            <p class="employer">ВКонтакте</p>
+            <h1 id="vacancy-title">Специалист по дизайну цифровых музеев</h1>
+          </div>
+          <div class="vacancy-bottom">
+            <div class="badges">
+              <span class="badge salary">
+                60 000 - 70 000 ₽
+              </span>
+              <span class="badge internship">
+                Стажировка
+              </span>
+            </div>
+            <p class="published">Опубликована 3 дня назад</p>
+          </div>
+        </section>
+        <div class="content">
+          <aside class="sidebar" aria-label="Отклик и работодатель">
+            <section class="card response">
+              <h2>Отклик</h2>
+              <button class="button primary">Откликнуться</button>
+              <button class="button">Пожаловаться</button>
+            </section>
+            <section class="card company">
+              <div class="company-heading">
+                <img src="images/vk.png" class="vk-logo" width="60" height="60" alt="">
+                <h2>ВКонтакте</h2>
+              </div>
+              <p>Универсальное средство для общения<br class="company-break"> и&nbsp;поиска друзей и&nbsp;одноклассников,<br class="company-break"> которым ежедневно пользуются десятки<br class="company-break"> миллионов человек.</p>
+              <button type="button" class="button">Сайт компании</button>
+            </section>
+          </aside>
+          <article class="card details" aria-label="Описание вакансии">
+            <h2>Какие задачи нужно выполнять?</h2>
+            <ul>
+              <li>Создание концепций и дизайна новых музеев и выставок;</li>
+              <li>Посещение музеев Москвы с целью выявления возможностей для добавления иммерсивных средств в&nbsp;экспозициях;</li>
+              <li>Сопровождение процесса продаж цифровой техники (голограммы, интерактивные бинокли и др.);</li>
+              <li>Подготовка презентаций, постов в социальных сетях;</li>
+              <li>Подготовка писем для организаций и музеев.</li>
+            </ul>
+            <h2>Что мы требуем?</h2>
+            <ul>
+              <li>Образование в области digital creativity</li>
+            </ul>
+            <h2>Какие условия?</h2>
+            <ul>
+              <li>Зарплата 150 тысяч в месяц;</li>
+              <li>Частично удалённый формат занятости</li>
+            </ul>
+          </article>
+        </div>
+      </main>
+      <footer class="footer">
+        <div class="footer-brand">
+          <strong>Mattee</strong>
+          <button>Опубликовать вакансию</button>
+        </div>
+        <nav aria-label="Навигация в подвале">
+          <button>Вакансии</button>
+          <button>Работодателям</button>
+          <button>Telegram</button>
+          <button>Техподдержка</button>
+        </nav>
+        <small>© 2025</small>
+      </footer>
+    </div>
+    <script>
+      let menuButton = document.querySelector('.menu-toggle');
+      let menu = document.querySelector('.mobile-menu');
+      
+      menuButton.onclick = function () {
+        menu.classList.toggle('open');
+        let isOpen = menu.classList.contains('open');
+        menuButton.setAttribute('aria-expanded', isOpen);
+        menuButton.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+      };
+    </script>
+  </body>
+</html>
